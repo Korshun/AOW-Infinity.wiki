@@ -1,6 +1,6 @@
 # Ask questions about the project here
 
-And write answers below the questions, please.
+And write answers under each question, please.
 
 ### Why does r2539 have separate `Bullet` and `Rifle` damagetypes?
 
