@@ -3,7 +3,7 @@
 * The rest of the maps that are up for consideration:
   - Mining site  
     + **Konda**: I'm for adding this one, we just need to modify the layout a bit because the obelisk is exposed to mechs from large distances where it can't see them, and neither the players inside the base can unless they go a bit further out
-    + **Your nick here**: I agree with Konda 100% (this is just a formatting example btw)
+    + **Your nick here**: I agree with Konda 100% (this is just a convenient copypasta for giving your thoughts here btw)
 
   - Disk Defrag
     + **Konda**: I've checked this map out one more time and I'm not sure anymore. It is a bit simple but still it's not that bad. It's your call on this one. I don't think this map is very popular nowadays, though... Well, I guess we can add it and then remove it in future releases if people constantly vote for another map when this map gets loaded.
