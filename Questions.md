@@ -6,4 +6,5 @@ And write answers under each question, please.
 
 ### Why does Shock Rifle have damagetype `Laser`? It's not laser at all, it's electricity.
 
-### Why is Tiberium damage called "chemical"? 
+### Why is Tiberium damage called "chemical"?
+Tiberium is a chemical weapon, like the Chemspray. They share their damage type. Much like in modern AOW versions the combustion autorifle shared the fire damagetype with flamethrower.
