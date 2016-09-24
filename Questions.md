@@ -8,4 +8,4 @@ And write answers under each question, please.
 When it comes to AOW's armor dynamics, specifically the "Laser vs Explosive" dynamics, the shock rifle is put in together with the laser guns. The plasma rifle is also put in this category and plasma projectiles have the damagetype "Laser". It's easier to manage things that way, since weapon damage types don't have other purpose than with armors in AOW.
 
 ### Why is Tiberium damage called "chemical"?
-Tiberium is a chemical weapon, like the Chemspray. When you shoots tiberium projectiles, they explode into chemicals. They share their damage type with chemspray's chemicals. Much like in modern AOW versions the combustion autorifle shares the fire damagetype with flamethrower.
+Tiberium is a chemical weapon, like the Chemspray. When you shoot tiberium projectiles, they explode into chemicals on impact. They share their damagetype with chemspray's chemicals. Much like in modern AOW versions the combustion autorifle shares the fire damagetype with flamethrower.
