@@ -1,5 +1,5 @@
 # Let's decide which maps to keep #
->Hey, if you guys insist on adding all of these then it's fine by me. It's not like any of these maps are terrible, but I still think we should have some discussion about this.  
+>Hey, if you guys insist on adding all of these then it's fine by me. It's not like any of these maps are super terrible, but I still think we should have some discussion about this.  
 
 -- Konda
 
