@@ -1,28 +1,31 @@
 # Let's decide which maps to keep #
+>Hey, if you guys insist on adding all of these then it's fine by me. It's not like any of these maps are terrible, but I still think we should have some discussion about this.  
 
-* The rest of the maps that are up for consideration:
-  - Mining site  
-    + **Konda**: I'm for adding this one, we just need to modify the layout a bit because the obelisk is exposed to mechs from large distances where it can't see them, and neither the players inside the base can unless they go a bit further out
-    + **Your nick here**: I agree with Konda 100% (this is just a convenient copypasta for giving your thoughts here btw)
+-- Konda
 
-  - Disk Defrag
-    + **Konda**: I've checked this map out one more time and I'm not sure anymore. It is a bit simple but still it's not that bad. It's your call on this one. I don't think this map is very popular nowadays, though... Well, I guess we can add it and then remove it in future releases if people constantly vote for another map when this map gets loaded.
+## The rest of the maps that are up for consideration ##
+- Mining site  
+  + **Konda**: I'm for adding this one, we just need to modify the layout a bit because the obelisk is exposed to mechs from large distances where it can't see them, and neither the players inside the base can unless they go a bit further out
+  + **Your nick here**: I agree with Konda 100% (this is just a convenient copypasta for giving your thoughts here btw)
 
-  - Hell's March
-    + **Konda**: I don't like this map. The middle area is wide open, getting into the enemy base from the front with infantry is impossible unless obelisk is dead, the back tunnel which connects both bases is also wide open... In my opinion the only things about this map that are cool are the music, the way it looks, and the secret that activates a map-scale retexturing script.
+- Disk Defrag
+  + **Konda**: I've checked this map out one more time and I'm not sure anymore. It is a bit simple but still it's not that bad. It's your call on this one. I don't think this map is very popular nowadays, though... Well, I guess we can add it and then remove it in future releases if people constantly vote for another map when this map gets loaded.
 
-  - Emerald Wasteland
-    + **Konda**: This map looks pretty good to me (in both layout and detail). I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
+- Hell's March
+  + **Konda**: I don't like this map. The middle area is wide open, getting into the enemy base from the front with infantry is impossible unless obelisk is dead, the back tunnel which connects both bases is also wide open... In my opinion the only things about this map that are cool are the music, the way it looks, and the secret that activates a map-scale retexturing script.
 
-  - Defunct Comission
-    + **Konda**: My main concern about this map is that it's so god damn huge. It may not seem that huge if you're mostly fighting in the mid area, but if you're trying to enter the enemy's base from an alternative entrance (where you have somewhat of a chance to do something to the base), you're up for a journey. And if you die, you're starting all over on that long-ass road.
+- Emerald Wasteland
+  + **Konda**: This map looks pretty good to me (in both layout and detail). I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
 
-      It's also a bit difficult to remember how the side entrances are structured and from where you can best get to them when you exit your own base... Those parts of the map look unnecessarily complicated.  
+- Defunct Comission
+  + **Konda**: My main concern with this map is that it's so god damn huge. It may not seem that huge if you're mostly fighting in the mid area, but if you're trying to enter the enemy's base from an alternative entrance (where you have somewhat of a chance to do something to the base), you're up for a journey. And if you die, you're starting all over on that long-ass road.
+
+    It's also a bit difficult to remember how the side entrances are structured and from where you can best get to them when you exit your own base... Those parts of the map look unnecessarily complicated.  
 If the map was considerably smaller and if the side entrances were simple, I'd give it a pass. But this way, unless it's something like a 12v12+ game, it's not a fun map to play on.
 
-  - Valley
+- Valley
 
-  - Renegade 2032
+- Renegade 2032
 
 ***
 # Original Document #
