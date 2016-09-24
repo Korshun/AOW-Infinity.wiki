@@ -12,7 +12,7 @@
     + **Konda**: I don't like this map. The middle area is wide open, getting into the enemy base from the front with infantry is impossible unless obelisk is dead, the back tunnel which connects both bases is also wide open... In my opinion the only things about this map that are cool are the music, the way it looks, and the secret that activates a map-scale retexturing script.
 
   - Emerald Wasteland
-    + **Konda**: This map looks pretty good to me. I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
+    + **Konda**: This map looks pretty good to me (in both layout and detail). I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
 
   - Defunct Comission
     + **Konda**: My main concern about this map is that it's so god damn huge. It may not seem that huge if you're mostly fighting in the mid area, but if you're trying to enter the enemy's base from an alternative entrance (where you have somewhat of a chance to do something to the base), you're up for a journey. And if you die, you're starting all over on that long-ass road.
