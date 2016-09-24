@@ -6,6 +6,7 @@
 ## The rest of the maps that are up for consideration ##
 - Mining site  
   + **Konda**: I'm for adding this one, we just need to modify the layout a bit because the obelisk is exposed to mechs from large distances where it can't see them, and neither the players inside the base can unless they go a bit further out
+  + **Korshun**: I agree with Konda 100% 
   + **Your nick here**: I agree with Konda 100% (this is just a convenient copypasta for giving your thoughts here btw)
 
 - Disk Defrag
