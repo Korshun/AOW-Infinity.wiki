@@ -28,6 +28,7 @@ If the map was considerably smaller and if the side entrances were simple, I'd g
 I don't know. I'm not personally a big fan of this map but that's just my personal bias, and I don't really have any objective arguments against the map, other than that it might be just a bit bigger/longer than it should be. So it's your call on this one. I'm staying neutral about this map.
 
 - Renegade 2032
+  + **Konda**: I would keep this one. It's similar to Renegade 2030 in the middle area, but everything else is completely different. Compared to Renegade 2030, this map feels more open and in my opinion it provides the experience of a unique map, even if it's insipired by Renegade 2030. If people don't play/like it after the project's release, we can remove the map in an update.
 
 ***
 # Original Document #
