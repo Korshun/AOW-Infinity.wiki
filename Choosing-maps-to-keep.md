@@ -24,6 +24,8 @@
 If the map was considerably smaller and if the side entrances were simple, I'd give it a pass. But this way, unless it's something like a 12v12+ game, it's not a fun map to play on.
 
 - Valley
+  + **Konda**: I was originally leaning against this map, but now I've checked it out once more and I have to say it's not as bad as I thought. There could still be some solid sniper camping on top of the hill, though.  
+I don't know. I'm not personally a big fan of this map but that's just my personal bias, and I don't really have any objective arguments against the map, other than that it might be just a bit bigger/longer than it should be. So it's your call on this one. I'm staying neutral about this map.
 
 - Renegade 2032
 
