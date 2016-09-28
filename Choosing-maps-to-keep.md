@@ -15,15 +15,17 @@
 
 - Hell's March
   + **Konda**: I don't like this map. The middle area is wide open, getting into the enemy base from the front with infantry is impossible unless obelisk is dead, the back tunnel which connects both bases is also wide open... In my opinion the only things about this map that are cool are the music, the way it looks, and the secret that activates a map-scale retexturing script.
+  + **Happy**: The only good thing about this map is its appearance. I don't personally like this map because it's too wide and plain. When obelisk is dead, the gameplay spices up a bit but it's still not enough to fix other gameplay issues. So I don't want to see this one in the release.
 
 - Emerald Wasteland
   + **Konda**: This map looks pretty good to me (in both layout and detail). I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
+  + **Happy**: As I said before in IRC, this one is good should've been added earlier.
 
 - Defunct Comission
   + **Konda**: My main concern with this map is that it's so god damn huge. It may not seem that huge if you're mostly fighting in the mid area, but if you're trying to enter the enemy's base from an alternative entrance (where you have somewhat of a chance to do something to the base), you're up for a journey. And if you die, you're starting all over on that long-ass road.
-
-    It's also a bit difficult to remember how the side entrances are structured and from where you can best get to them when you exit your own base... Those parts of the map look unnecessarily complicated.  
+  It's also a bit difficult to remember how the side entrances are structured and from where you can best get to them when you exit your own base... Those parts of the map look unnecessarily complicated.  
 If the map was considerably smaller and if the side entrances were simple, I'd give it a pass. But this way, unless it's something like a 12v12+ game, it's not a fun map to play on.
+  + **Happy**: I totally agree. Despite the fact that it got shittons of different Easter eggs and cool locations, it is too boring and huge. What's more, almost all buildings could be blown up within one good stealth rush cuz it's hard to protect bases like that IMO.
 
 - Valley
   + **Konda**: I was originally leaning against this map, but now I've checked it out once more and I have to say it's not as bad as I thought. There could still be some solid sniper camping on top of the hill, though.  
@@ -31,6 +33,7 @@ I don't know. I'm not personally a big fan of this map but that's just my person
 
 - Renegade 2032
   + **Konda**: I would keep this one. It's similar to Renegade 2030 in the middle area, but everything else is completely different. Compared to Renegade 2030, this map feels more open and in my opinion it provides the experience of a unique map, even if it's insipired by Renegade 2030. If people don't play/like it after the project's release, we can remove the map in an update.
+  + **Happy**: I doubt that this one is playable. I hardly remember any finished rounds on this map.
 
 ***
 # Original Document #
