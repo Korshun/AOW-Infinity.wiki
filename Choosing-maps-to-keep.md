@@ -19,7 +19,7 @@
 
 - Emerald Wasteland
   + **Konda**: This map looks pretty good to me (in both layout and detail). I wonder why this map isn't played nowadays. Could be because AOW 2.1's map pack is full of bloat so it never gets to a map like this. I say add this one.
-  + **Happy**: As I said before in IRC, this one is good should've been added earlier.
+  + **Happy**: As I said before in IRC, this one is good and should've been added earlier.
 
 - Defunct Comission
   + **Konda**: My main concern with this map is that it's so god damn huge. It may not seem that huge if you're mostly fighting in the mid area, but if you're trying to enter the enemy's base from an alternative entrance (where you have somewhat of a chance to do something to the base), you're up for a journey. And if you die, you're starting all over on that long-ass road.
