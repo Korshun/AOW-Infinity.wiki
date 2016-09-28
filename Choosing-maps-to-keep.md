@@ -7,6 +7,7 @@
 - Mining site  
   + **Konda**: I'm for adding this one, we just need to modify the layout a bit because the obelisk is exposed to mechs from large distances where it can't see them, and neither the players inside the base can unless they go a bit further out
   + **Korshun**: I agree with Konda 100% 
+  + **Happy**: I don't mind adding this map to the list. However, there're some serious layout edits to be done (including the ones mentioned above): replace the old bridge with 3d floor (there's also a physical reason behind that move), put more obstacles on the map (because vast open areas always cause common sniper fest, also mechs start to dominate) and just make some visual changes in order to make the map look more modern.
   + **Your nick here**: I agree with Konda 100% (this is just a convenient copypasta for giving your thoughts here btw)
 
 - Disk Defrag
